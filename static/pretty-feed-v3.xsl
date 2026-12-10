@@ -143,9 +143,6 @@ This file is in BETA. Please test and contribute to the discussion:
                 Visit <a href="https://aboutfeeds.com">About Feeds</a> to get started with newsreaders and subscribing. It's free.
               </small>
               <p></p>
-              <small>
-                  Heavily inspired from <a href="https://daverupert.com/atom.xml">Dave Rupert</a>'s RSS feed styling.
-              </small>
             </div>
             <!-- Image from : https://giphy.com/stickers/transparent-happy-jeong5mog-ifXWIrbONpgB5B6n5m -->
             <img src="/images/for-rss-feed.gif" alt="yOU foUnd mE" />
